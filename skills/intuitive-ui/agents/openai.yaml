@@ -1,0 +1,4 @@
+interface:
+  display_name: "Intuitive UI"
+  short_description: "Simplify app screens, actions and navigation"
+  default_prompt: "Use $intuitive-ui to simplify this flow and decide which actions belong together without adding explanatory copy."
